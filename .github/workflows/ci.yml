@@ -17,8 +17,6 @@ jobs:
   validate:
     runs-on: macos-15
     timeout-minutes: 25
-    env:
-      PKI_SWIFT_CACHE: ${{ runner.temp }}/rental-swift-cache
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
@@ -29,6 +27,7 @@ jobs:
           package-manager-cache: false
       - name: Toolchain
         run: |
+          echo "PKI_SWIFT_CACHE=$RUNNER_TEMP/rental-swift-cache" >> "$GITHUB_ENV"
           node --version
           swift --version
           xcodebuild -version
