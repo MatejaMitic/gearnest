@@ -1,0 +1,77 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 60;
+	objects = {
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* RentalApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* RentalApp.swift */; };
+		A10000000000000000000002 /* RentalAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* RentalAppTests.swift */; };
+		A10000000000000000000003 /* RentalCore in Frameworks */ = {isa = PBXBuildFile; productRef = A60000000000000000000001 /* RentalCore */; };
+		A10000000000000000000004 /* RentalCore in Frameworks */ = {isa = PBXBuildFile; productRef = A60000000000000000000002 /* RentalCore */; };
+		A10000000000000000000005 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006; };
+		A10000000000000000000006 /* RentalStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007; };
+/* End PBXBuildFile section */
+/* Begin PBXContainerItemProxy section */
+		A30000000000000000000001 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = A40000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = A50000000000000000000002; remoteInfo = RentalApp; };
+/* End PBXContainerItemProxy section */
+/* Begin PBXFileReference section */
+		A20000000000000000000001 /* RentalApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RentalApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* RentalAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RentalAppTests.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000000000000000000004 /* RentalApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RentalApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000005 /* RentalAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RentalAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A20000000000000000000007 /* RentalStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RentalStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+/* Begin PBXFrameworksBuildPhase section */
+		A70000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000003 /* RentalCore in Frameworks */, ); runOnlyForDeploymentPostprocessing = 0; };
+		A70000000000000000000002 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000004 /* RentalCore in Frameworks */, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXGroup section */
+		A80000000000000000000001 = {isa = PBXGroup; children = (A80000000000000000000002 /* RentalApp */, A80000000000000000000003 /* RentalAppTests */, A80000000000000000000004 /* Products */, ); sourceTree = "<group>"; };
+		A80000000000000000000002 /* RentalApp */ = {isa = PBXGroup; path = RentalApp; sourceTree = "<group>"; children = (A20000000000000000000001 /* RentalApp.swift */, A20000000000000000000007 /* RentalStore.swift */, A20000000000000000000003 /* Info.plist */, A20000000000000000000006 /* Assets.xcassets */, ); };
+		A80000000000000000000003 /* RentalAppTests */ = {isa = PBXGroup; path = RentalAppTests; sourceTree = "<group>"; children = (A20000000000000000000002 /* RentalAppTests.swift */, ); };
+		A80000000000000000000004 /* Products */ = {isa = PBXGroup; name = Products; sourceTree = "<group>"; children = (A20000000000000000000004 /* RentalApp.app */, A20000000000000000000005 /* RentalAppTests.xctest */, ); };
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* RentalAppTests */ = {isa = PBXNativeTarget; buildConfigurationList = A90000000000000000000002 /* Build configuration list for PBXNativeTarget "RentalAppTests" */; buildPhases = (A70000000000000000000003 /* Sources */, A70000000000000000000002 /* Frameworks */, A70000000000000000000004 /* Resources */, ); buildRules = (); dependencies = (A30000000000000000000001 /* PBXTargetDependency */, ); name = RentalAppTests; packageProductDependencies = (A60000000000000000000002 /* RentalCore */, ); productName = RentalAppTests; productReference = A20000000000000000000005 /* RentalAppTests.xctest */; productType = "com.apple.product-type.bundle.unit-test"; };
+		A50000000000000000000002 /* RentalApp */ = {isa = PBXNativeTarget; buildConfigurationList = A90000000000000000000001 /* Build configuration list for PBXNativeTarget "RentalApp" */; buildPhases = (A70000000000000000000005 /* Sources */, A70000000000000000000001 /* Frameworks */, A70000000000000000000006 /* Resources */, ); buildRules = (); dependencies = (); name = RentalApp; packageProductDependencies = (A60000000000000000000001 /* RentalCore */, ); productName = RentalApp; productReference = A20000000000000000000004 /* RentalApp.app */; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+		A40000000000000000000001 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; TargetAttributes = {A50000000000000000000002 = {CreatedOnToolsVersion = 16.0; }; A50000000000000000000001 = {CreatedOnToolsVersion = 16.0; TestTargetID = A50000000000000000000002; }; }; }; buildConfigurationList = A90000000000000000000003 /* Build configuration list for PBXProject "RentalApp" */; compatibilityVersion = "Xcode 15.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ); mainGroup = A80000000000000000000001; packageReferences = (A60000000000000000000003 /* XCLocalSwiftPackageReference "RentalCore" */, ); productRefGroup = A80000000000000000000004 /* Products */; projectDirPath = ""; projectRoot = ""; targets = (A50000000000000000000002 /* RentalApp */, A50000000000000000000001 /* RentalAppTests */, ); };
+/* End PBXProject section */
+/* Begin PBXResourcesBuildPhase section */
+		A70000000000000000000004 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A70000000000000000000006 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000005, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+		A70000000000000000000003 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000002 /* RentalAppTests.swift in Sources */, ); runOnlyForDeploymentPostprocessing = 0; };
+		A70000000000000000000005 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000001 /* RentalApp.swift in Sources */, A10000000000000000000006 /* RentalStore.swift in Sources */, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+/* Begin PBXTargetDependency section */
+		A30000000000000000000002 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = A50000000000000000000002 /* RentalApp */; targetProxy = A30000000000000000000001 /* PBXContainerItemProxy */; };
+/* End PBXTargetDependency section */
+/* Begin XCBuildConfiguration section */
+		AA0000000000000000000001 /* Debug app */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ENABLE_TESTABILITY = YES; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = RentalApp/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = edu.etf.pki.RentalApp; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+		AA0000000000000000000002 /* Release app */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = RentalApp/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = edu.etf.pki.RentalApp; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+		AA0000000000000000000003 /* Debug tests */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; PRODUCT_BUNDLE_IDENTIFIER = edu.etf.pki.RentalAppTests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RentalApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RentalApp"; }; name = Debug; };
+		AA0000000000000000000004 /* Release tests */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; PRODUCT_BUNDLE_IDENTIFIER = edu.etf.pki.RentalAppTests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RentalApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RentalApp"; }; name = Release; };
+		AA0000000000000000000005 /* Debug project */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Debug; };
+		AA0000000000000000000006 /* Release project */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Release; };
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+		A90000000000000000000001 /* Build configuration list for PBXNativeTarget "RentalApp" */ = {isa = XCConfigurationList; buildConfigurations = (AA0000000000000000000001 /* Debug app */, AA0000000000000000000002 /* Release app */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A90000000000000000000002 /* Build configuration list for PBXNativeTarget "RentalAppTests" */ = {isa = XCConfigurationList; buildConfigurations = (AA0000000000000000000003 /* Debug tests */, AA0000000000000000000004 /* Release tests */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A90000000000000000000003 /* Build configuration list for PBXProject "RentalApp" */ = {isa = XCConfigurationList; buildConfigurations = (AA0000000000000000000005 /* Debug project */, AA0000000000000000000006 /* Release project */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+/* Begin XCLocalSwiftPackageReference section */
+		A60000000000000000000003 /* XCLocalSwiftPackageReference "RentalCore" */ = {isa = XCLocalSwiftPackageReference; relativePath = RentalCore; };
+/* End XCLocalSwiftPackageReference section */
+/* Begin XCSwiftPackageProductDependency section */
+		A60000000000000000000001 /* RentalCore */ = {isa = XCSwiftPackageProductDependency; package = A60000000000000000000003 /* XCLocalSwiftPackageReference "RentalCore" */; productName = RentalCore; };
+		A60000000000000000000002 /* RentalCore */ = {isa = XCSwiftPackageProductDependency; package = A60000000000000000000003 /* XCLocalSwiftPackageReference "RentalCore" */; productName = RentalCore; };
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A40000000000000000000001 /* Project object */;
+}

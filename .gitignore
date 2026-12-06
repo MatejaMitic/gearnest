@@ -1,0 +1,36 @@
+# Local configuration and data
+.env
+.env.*
+!.env.example
+podaci/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Swift / Xcode
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.ipa
+*.dSYM/
+*.xcresult/
+
+# Optional browser-test dependencies and generated output
+node_modules/
+playwright-report/
+test-results/
+coverage/
+tmp/
+*.zip
+
+# Editor / operating system
+.DS_Store
+.idea/
+.vscode/
+*~

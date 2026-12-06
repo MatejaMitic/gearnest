@@ -1,0 +1,30 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+import { once } from 'node:events';
+import { mkdtemp, readdir, rm } from 'node:fs/promises';
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
+import { fileURLToPath } from 'node:url';
+import { createApp } from '../servis/server.mjs';
+
+const run=promisify(execFile);
+test('Isti RentalAPI kao na iPhone-u prolazi korisnički tok preko URLSession; administrator čita isti obračun',async t=>{
+  const work=await mkdtemp(join(tmpdir(),'pki-swift-http-'));
+  const app=createApp({dbPath:join(work,'inventar.sqlite')});
+  t.after(async()=>{await app.close();await rm(work,{recursive:true,force:true});});
+  const basePath=fileURLToPath(new URL('../ios/RentalCore/Sources/RentalCore/',import.meta.url));
+  const files=(await readdir(basePath)).filter(x=>x.endsWith('.swift')).map(x=>join(basePath,x));
+  const executable=join(work,'probe');
+  await run('/usr/bin/swiftc',['-swift-version','5','-module-cache-path',process.env.PKI_SWIFT_CACHE||join(work,'modules'),...files,fileURLToPath(new URL('./KlijentProba.swift',import.meta.url)),'-o',executable]);
+  app.server.listen(0,'127.0.0.1');await once(app.server,'listening');
+  const base='http://127.0.0.1:'+app.server.address().port;
+  const result=await run(executable,[base,fileURLToPath(new URL('../resursi/microphone.jpg',import.meta.url))]);
+  const id=result.stdout.trim();
+  const login=await fetch(base+'/api/login',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({role:'admin',username:'admin',password:'Admin1234!'})});
+  const {data}=await login.json();
+  const list=await fetch(base+'/api/rentals',{headers:{Authorization:'Bearer '+data.token}});
+  const record=(await list.json()).data.find(r=>r.id===id);
+  assert.equal(record.user.email,'proba@example.org'); assert.equal(record.photoIds.length,1); assert.ok(record.endedAt);
+});

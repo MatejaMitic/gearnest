@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d6ec45">
+  <title>Inventar · Administracija</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Pređi na sadržaj</a>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <section id="login" class="login-screen" aria-labelledby="login-title">
+    <div class="login-card">
+      <div class="brand-mark" aria-hidden="true">I.</div>
+      <p class="eyebrow">FAKULTETSKI INVENTAR <span>·</span> ADMIN</p>
+      <h1 id="login-title">Dobro došli.</h1>
+      <p class="muted">Prijavite se administratorskim nalogom.</p>
+      <form id="login-form" class="stack">
+        <label>Korisničko ime<input name="username" autocomplete="username" required autofocus></label>
+        <label>Lozinka<input name="password" type="password" autocomplete="current-password" required></label>
+        <button class="button primary full" type="submit">Prijavi se <span aria-hidden="true">↗</span></button>
+        <p id="login-error" class="error" role="alert"></p>
+      </form>
+      <p class="fine">Pristup imaju samo ovlašćeni administratori.</p>
+    </div>
+  </section>
+  <div id="shell" class="shell" hidden>
+    <aside id="sidebar" class="sidebar" aria-label="Glavna navigacija">
+      <a class="wordmark" href="#overview" aria-label="Inventar, početna"><span class="brand-mark small">I.</span><span>Inventar<small>FAKULTETSKA OPREMA</small></span></a>
+      <p class="nav-label">RADNI PROSTOR</p>
+      <nav class="nav">
+        <button data-page="overview" class="nav-item active"><span>⌂</span> Pregled</button>
+        <button data-page="equipment" class="nav-item"><span>▦</span> Oprema</button>
+        <button data-page="rentals" class="nav-item"><span>↗</span> Iznajmljivanja</button>
+        <button data-page="calendar" class="nav-item"><span>▦</span> Kalendar <span id="calendar-count" class="nav-count"></span></button>
+        <button data-page="issues" class="nav-item"><span>!</span> Prijave <span id="issue-count" class="nav-count"></span></button>
+      </nav>
+      <div class="sidebar-bottom"><div class="admin-chip"><span class="avatar">A</span><span id="side-user">Administrator<small>Administrator</small></span></div><button id="logout" class="logout"><span aria-hidden="true">↪</span> Odjavi se</button></div>
+    </aside>
+    <main id="main" class="main">
+      <header class="topbar"><button id="menu-toggle" class="icon-button menu-toggle" aria-label="Otvori navigaciju" aria-expanded="false">☰</button><div class="crumb">ADMINISTRACIJA <span>/</span> <b id="crumb-current">PREGLED</b></div><div class="top-right"><span class="live-dot"></span><span class="muted" id="connection-label">Sistem aktivan</span><button class="user-mini" data-page="profile" aria-label="Otvori profil"><span id="top-initial" class="avatar">A</span></button></div></header>
+      <div id="connection-banner" class="connection-banner" hidden>Veza sa serverom nije dostupna. Prikaz možda nije ažuran. <button id="retry-load" class="text-button">Pokušaj ponovo</button></div>
+      <div id="content" class="content" tabindex="-1"></div>
+    </main>
+  </div>
+  <dialog id="dialog" class="dialog"><form method="dialog" class="dialog-close-row"><button class="icon-button" aria-label="Zatvori">×</button></form><div id="dialog-content"></div></dialog>
+</body>
+</html>

@@ -1,0 +1,53 @@
+name: macOS checks and iOS build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: macos-15
+    timeout-minutes: 25
+    env:
+      PKI_SWIFT_CACHE: ${{ runner.temp }}/rental-swift-cache
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - name: Toolchain
+        run: |
+          node --version
+          swift --version
+          xcodebuild -version
+      - name: Service and Swift HTTP integration
+        run: node --test implementacija-ios/servis/server.test.mjs implementacija-ios/provere/*.test.mjs
+      - name: Swift core tests
+        run: bash implementacija-ios/provere/testovi-jezgra.sh
+      - name: Project metadata and web syntax
+        run: |
+          plutil -lint implementacija-ios/ios/RentalApp/Info.plist implementacija-ios/ios/RentalApp.xcodeproj/project.pbxproj
+          xmllint --noout implementacija-ios/ios/RentalApp.xcodeproj/xcshareddata/xcschemes/RentalApp.xcscheme
+          node --input-type=module --check < implementacija-ios/admin/app.js
+      - name: Build unsigned iOS simulator app
+        run: |
+          xcodebuild \
+            -project implementacija-ios/ios/RentalApp.xcodeproj \
+            -scheme RentalApp \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath "$RUNNER_TEMP/RentalDerivedData" \
+            CODE_SIGNING_ALLOWED=NO build

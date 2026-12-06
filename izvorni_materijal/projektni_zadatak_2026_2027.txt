@@ -1,0 +1,198 @@
+--- STRANA 1 ---
+ 
+ELEKTROTEHNIČKI FAKULTET 
+Univerziteta u Beogradu 
+Katedra za računarsku tehniku i informatiku 
+ 
+ 
+ 
+Predmet: Programiranje korisničkih interfejsa (13M111PKI) 
+Nastavnik: prof. dr Marija Punt 
+Asistent: doc. dr Jelica Cincović 
+Školska godina: 2026/2027 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Projekat za domaći rad 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Napomena 
+Pročitati tekst zadatka u celini i pažljivo, pre započinjanja realizacije ili traženja pomoći. Ukoliko u zadatku 
+nešto nije dovoljno precizno definisano ili su postavljeni kontradiktorni zahtevi, student treba da uvede 
+razumne pretpostavke, da ih temeljno obrazloži i da nastavi da izgrađuje preostali deo svog rešenja na 
+temeljima uvedenih pretpostavki. Zahtevi su namerno nedovoljno detaljni, jer se od studenata očekuje 
+kreativnost i profesionalni pristup u rešavanju praktičnih problema. 
+
+
+--- STRANA 2 ---
+Tekst zadatka: 
+ 
+Potrebno je realizovati sistem čiji je cilj da omogući organizovano, efikasno i bezbedno iznajmljivanje 
+tehničke opreme na fakultetu (npr. kamere, mikrofoni, laptopovi i slično), kao i njihovo praćenje tokom 
+korišćenja i održavanja. 
+ 
+Sistem poseduje dva tipa korisnika: Korisnik i Administrator, a svaki korisnik poseduje lične podatke, kao 
+što su ime, prezime, kontakt telefon i email adresa, kao i podatke potrebne za prijavljivanje na sistem 
+(korisničko ime i lozinka). Sistem omogućava svakom korisniku izmenu sopstvenih ličnih podataka i 
+promenu lozinke. 
+ 
+KORISNIK ima mogućnost da pregleda dostupnu opremu u sistemu. Oprema se prikazuje u katalogu, sa 
+osnovnim podacima za svaku stavku (fotografija  i naziv). Kada korisnik izabere opremu, prikazuju se detalji 
+(tip, opis, cena po satu) i kalendar dostupnosti sa slobodnim i zauzetim terminima. 
+Iznajmljivanje počinje rezervacijom željenog termina u kalendaru. Prilikom rezervacije sistem proverava da 
+li je oprema dostupna u izabranom periodu i, ako jeste, zauzima taj termin. Kada dođe vreme za 
+preuzimanje, korisnik potvrđuje da je opremu preuzeo  (najranije sat vremena pre početka rezervacije) . 
+Sistem tada beleži vreme početka korišćenja i pokreće aktivno iznajmljivanje. 
+Tokom trajanja iznajmljivanja, sistem kontinuirano vodi evidenciju o vremenu korišćenja opreme i na 
+osnovu tog vremena vrši obračun cene iznajmljivanja. Korisnik u svakom trenutku može da vidi informacije 
+o aktivnom iznajmljivanju, uključujući trenutno trajanje i ukupni iznos za plaćanje. 
+Po završetku korišćenja opreme, korisnik evidentira vraćanje opreme. Tom prilikom sistem beleži vreme 
+završetka iznajmljivanja, čime se formira konačan obračun ukupne cene. Korisnik je u obavezi da fotografiše  
+opremu prilikom vraćanja, a fotografije se čuvaju u sistemu kao evidencija o stanju opreme nakon 
+korišćenja. 
+Korisnik može da pregleda istoriju svojih iznajmljivanja, uključujući datum, trajanje i ukupnu cenu svakog 
+iznajmljivanja. Takođe, korisnik dobija obaveštenja unutar aplikacije o uspešnom započinjanju i završetku 
+iznajmljivanja. 
+U slučaju uočenih nepravilnosti, korisnik može prijaviti problem sa opremom unosom kratkog opisa i 
+dodavanjem fotografije, čime se omogućava brza reakcija administratora. 
+ 
+ADMINISTRATOR ima mogućnost upravljanja svom opremom u sistemu. To obuhvata dodavanje nove 
+opreme, izmenu postojećih podataka i promenu statusa opreme u zavisnosti od njene dostupnosti i 
+ispravnosti. 
+Administrator ima uvid u sva iznajmljivanja, pri čemu može da pregleda podatke o korisniku, vremenu 
+početka i završetka iznajmljivanja, kao i konačan obračun cene. Takođe, administrator ima pristup 
+fotografijama opreme koje su korisnici napravili prilikom vraćanja. Administrator može da pregleda 
+kalendar svih rezervacija radi uvida u zauzetost opreme. 
+Na osnovu prijavljenih problema i dostavljenih fotografija, administrator donosi odluke o daljim 
+aktivnostima, kao što su slanje opreme na održavanje ili njeno privremeno isključivanje iz sistema. 
+ 
+Korisnik će sistem koristiti putem mobilne aplikacije, dok će administrator pristupati sistemu preko veb 
+aplikacije. Iz tog razloga, potrebno je razviti odgovarajuća softverska rešenja koja će omogućiti nesmetano 
+
+--- STRANA 3 ---
+korišćenje sistema za oba tipa korisnika, uz jasno razdvojene funkcionalnosti i ovlašćenja. Za potrebe ovog 
+projekta nije neophodna upotreba baze podataka. Podaci se mogu čuvati lokalno, na odgovarajući način, u 
+skladu sa izabranim rešenjem, pri čemu je po trebno obezbediti da sve funkcionalnosti sistema budu u 
+potpunosti operativne. Lokalno čuvanje podataka treba da omogući osnovnu konzistentnost, dostupnost i 
+ispravno funkcionisanje sistema tokom njegovog rada. 
+ 
+ 
+Zadaci: 
+ 
+Projekat koji izrađuje svaki student sastoji se iz zadataka opisanih u nastavku. Materijale pripremiti prema 
+uputstvima datim u zadacima. 
+ 
+Zadatak 1 – Analiza korisničkih zahteva iz ugla razvoja korisničkog interfejsa (15 poena) 
+ 
+Potrebno je dokumentovati korisnički interfejs opisanog sistema. Dokument treba da objasni šta korisnik 
+može da radi, koje podatke unosi i kako izvršava akcije, bez opisa vizuelnog izgleda i rasporeda elemenata 
+na ekranu. 
+ 
+Dokument treba da sadrži sledeće celine: 
+1. Cilj 
+Ukratko opisati svrhu sistema i problem koji rešava. 
+2. Opseg 
+Navesti koje funkcionalnosti ulaze u projekat, a koje su van opsega. Potrebno je navesti  sve 
+funkcionalnosti koje ulaze u opseg, a najmanje 3 funkcionalnosti van opsega. 
+ 
+Primer: 
+U opseg ulaze katalog opreme, kalendar dostupnosti, preuzimanje i vraćanje opreme.  
+Van opsega su čet sa administratorom, korišćenje LLM modela za automatsko predlaganje 
+termina ili generisanje opisa prijave problema, kao i automatsko slanje email/SMS podsetnika o 
+rezervaciji. 
+3. Korisnici i uloge 
+Opisati uloge Korisnik i Administrator i njihova ovlašćenja, tj. koje sve mogućnosti imaju 
+(mobilna / veb aplikacija). 
+4. Ograničenja i pretpostavke 
+Navesti ograničenja i pretpostavke potrebne za rad sistema. Navesti najmanje 5 stavki. 
+ 
+Primer: 
+Podaci se čuvaju lokalno, bez obavezne baze podataka. Preklapanje termina za istu opremu nije 
+dozvoljeno. Prilikom vraćanja opreme korisnik je u obavezi da priloži fotografiju. 
+5. Tok korišćenja 
+Opisati dva uspešna slučaja korišćenja sistema. 
+
+--- STRANA 4 ---
+Primer: 
+Korisnik se prijavi i u sekciji pregleda svog profila promeni svoje prezime. 
+6. Opis funkcionalnosti 
+Za svaku funkcionalnost sistema dati opis u formatu: 
+ 
+Funkcionalnost: naziv 
+Podaci: podaci koje korisnik unosi ili koje sistem koristi 
+Opis: način korišćenja funkcionalnosti, ponašanje sistema u slučaju uspeha i u slučaju greške 
+ 
+Primer: 
+Funkcionalnost: Registracija korisnika 
+Podaci: 
+Ime, prezime, kontakt telefon, email adresa, korisničko ime, lozinka. 
+Opis: 
+Prilikom izbora opcije za registraciju, korisniku se prikazuje ekran sa poljima za unos ličnih 
+podataka i podataka za kreiranje korisničkog naloga. Korisnik unosi tražene podatke i potvrđuje 
+registraciju. Sistem proverava da li su sva obavezna polja popunjena i da li je korisničko ime već u 
+upotrebi. 
+U slučaju uspešne registracije, sistem obaveštava korisnika da je nalog uspešno kreiran i 
+omogućava prelazak na ekran za prijavljivanje. 
+U slučaju da neki od podataka nije unet ili je neispravan, sistem prikazuje odgovarajuću poruku o 
+grešci i zahteva ispravku podataka. 
+ 
+Funkcionalnost: Prijavljivanje na sistem 
+Podaci: 
+Korisničko ime i lozinka. 
+Opis: 
+Prilikom pokretanja aplikacije ili izbora opcije za prijavljivanje, korisniku se prikazuje ekran sa 
+poljima za unos korisničkog imena i lozinke. Nakon unosa podataka, korisnik potvrđuje prijavu.  
+Sistem vrši proveru unetih podataka. 
+U slučaju uspešnog prijavljivanja, sistem prikazuje glavni ekran aplikacije i omogućava korisniku 
+pristup svim funkcionalnostima u skladu sa njegovim ovlašćenjima. 
+U slučaju pogrešno unetih podataka ili izostanka nekog od obaveznih podataka, sistem prikazuje 
+poruku o grešci i omogućava ponovni unos podataka. 
+ 
+Pojedine funkcionalnosti mogu, pored tekstualnog opisa, biti prikazane i storyboarding-om. 
+ 
+Priložiti dati dokument u elektronskoj formi na sledećem linku:  
+https://rti.etf.bg.ac.rs/domaci/index.php?servis=PKI_2627_Prva_faza 
+ 
+Rok za predaju je 10.12.2026. do 23:59h. 
+ 
+ 
+
+--- STRANA 5 ---
+Zadatak 2 - Realizacija prototipa sistema (20 poena) 
+ 
+Realizovati interaktivni prototip (kompjuterski, video, papirni) korisničkog interfejsa datog sistema 
+i za mobilnu i za veb aplikaciju.  
+ 
+Moguće je koristiti neki od alata za izradu prototipa (npr. Figma, InVision, Pencil Project) ili dostaviti video 
+snimak na kome se simuliraju sve funkcionalnosti papirnog prototipa – maksimalne dužine do 5 min. 
+Papirni prototip se može predati i uživo, i potrebno je kontaktirati predmetne nastavnike za predaju. 
+ 
+Priložiti dati dokument u elektronskoj formi na sledećem linku: 
+https://rti.etf.bg.ac.rs/domaci/index.php?servis=PKI_2627_Druga_faza 
+ 
+Rok za predaju je 31.12.2026. do 23:59h. 
+ 
+Zadatak 3 – Implementacija sistema (35 poena) 
+ 
+Nakon definisanja svih zahteva i korisničkog interfejsa, neophodno je izvršiti implementaciju opisanog 
+sistema. Implementacija podrazumeva razvoj sistema  (veb i mobilne aplikacije)  tako da sve njegove 
+funkcionalnosti budu potpuno operativne i da korisnici mogu nesmetano koristiti sistem u skladu sa 
+definisanim specifikacijama. 
+ 
+Opšte napomene: 
+ 
+1. Zadaci 1 i 2 predstavljaju predispitnu obavezu i ne mogu se naknadno predavati. 
+ 
+2. Zadatak 3 se brani usmeno u ispitnom roku i datum odbrane će biti zakazan putem mailing liste. 
+3. Na odbranu projekta potrebno je doneti proizvode sva tri zadatka. 
