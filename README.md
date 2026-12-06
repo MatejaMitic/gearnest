@@ -1,5 +1,7 @@
 # Faculty Equipment Rental · iOS
 
+[![macOS checks and iOS build](https://github.com/MatejaMitic/faculty-equipment-rental-ios/actions/workflows/ci.yml/badge.svg)](https://github.com/MatejaMitic/faculty-equipment-rental-ios/actions/workflows/ci.yml)
+
 A university equipment rental system with a **native SwiftUI iPhone app**, a **web administration interface**, and a shared **Node.js 24 + SQLite service**. Built for the User Interface Programming course (PKI), School of Electrical Engineering, University of Belgrade, 2026/2027.
 
 Maintained by **Mateja Mitić**. The application and original course documentation use Serbian Latin script. This repository contains the native iOS implementation of project task 3.
@@ -92,7 +94,7 @@ bash implementacija-ios/provere/tipovi-ui.sh
 
 The implementation validation recorded **20 service/integration tests**, **11 additional client scenarios**, and **5 Swift core tests** passing. The client scenarios include browser interactions, Swift URLSession traffic and a rendered SwiftUI calendar. See the separate [service report](implementacija-ios/dokumentacija/ios-sqlite/validacija-servisa.md) and [client report](implementacija-ios/dokumentacija/ios-sqlite/validacija-klijenata.md).
 
-Those reports do **not** establish a successful iOS simulator/device build: full Xcode and a physical iPhone were unavailable in the original environment. The included [CI workflow](.github/workflows/ci.yml) attempts an unsigned simulator build on a macOS runner. Consult its actual run result. Real camera capture, system permissions and device Keychain/LAN behavior require a physical-device check.
+The original reports were written without full Xcode. A subsequent [GitHub CI run](https://github.com/MatejaMitic/faculty-equipment-rental-ios/actions/runs/47715008526) passed all 20 service/integration tests, all 5 Swift core tests and an **unsigned iOS simulator build with Xcode 16.4**. See the [CI verification note](implementacija-ios/dokumentacija/ios-sqlite/github-ci.md) and the [latest workflow result](https://github.com/MatejaMitic/faculty-equipment-rental-ios/actions/workflows/ci.yml). Real camera capture, system permissions and device Keychain/LAN behavior still require a physical-device check.
 
 ## Repository layout
 

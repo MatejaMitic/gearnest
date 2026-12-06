@@ -77,3 +77,7 @@ node --test provere/validator-ui.mjs
 Za Xcode test izaberite dostupni simulator u šemi RentalApp i pokrenite Product → Test. Priloženi XCTest slučajevi proveravaju obračun, pripremu JPEG-a i razdvajanje naloga u sistemskom Keychain-u. Na uređaju proverite i odbijanje dozvole, ponavljanje snimka i uspešan povratak sa pravom kamerom. Mrežna proba sa testnim JPEG-om koristi isti API kao mobilna aplikacija. Provera tipova koristi Mac Catalyst varijantu UIKit-a iz macOS SDK-a.
 
 Podešavanja za pristup lokalnoj mreži i lokalni HTTP zasnivaju se na Apple dokumentaciji. [Local Network Privacy](https://developer.apple.com/documentation/technotes/tn3179-understanding-local-network-privacy) · [NSAllowsLocalNetworking](https://developer.apple.com/documentation/bundleresources/information-property-list/nsapptransportsecurity/nsallowslocalnetworking).
+
+## GitHub i naknadna provera
+
+[Privatni GitHub repozitorijum](https://github.com/MatejaMitic/faculty-equipment-rental-ios) sadrži izvorni kod i uputstva. Naknadna [GitHub CI provera](dokumentacija/ios-sqlite/github-ci.md) od 7.12.2026. potvrdila je iOS simulator build na Xcode-u 16.4, uz 20 servisnih/integracionih i pet Swift testova. Fizička kamera i dozvole na iPhone-u ostaju zasebna provera.

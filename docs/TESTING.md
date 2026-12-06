@@ -55,6 +55,6 @@ The original implementation reports record 20 service/integration tests, 11 addi
 - [Client validation](../implementacija-ios/dokumentacija/ios-sqlite/validacija-klijenata.md)
 - [Requirements matrix](../implementacija-ios/dokumentacija/ios-sqlite/matrica.md)
 
-At original delivery, full Xcode and a physical device were unavailable. Adding a workflow alone does not establish a successful iOS build; inspect the actual Actions run.
+At original delivery, full Xcode and a physical device were unavailable. The subsequent [GitHub run 3](https://github.com/MatejaMitic/faculty-equipment-rental-ios/actions/runs/47715008526) successfully built the unsigned iOS simulator app on Xcode 16.4 and repeated all 20 service/integration and 5 Swift core tests. See the [supplemental CI report](../implementacija-ios/dokumentacija/ios-sqlite/github-ci.md). Physical-device checks remain separate.
 
 The workflow uses the official [checkout](https://github.com/actions/checkout) and [setup-node](https://github.com/actions/setup-node) actions, pinned to commit IDs, and GitHub's [macOS 15 runner image](https://github.com/actions/runner-images/blob/main/images/macos/macos-15-Readme.md).

@@ -60,3 +60,7 @@ Arhitekturu i prihvatne kriterijume definisao je gpt-6.2-astra sa nivoom rasuđi
 Validator servisa izvršio je 19 provera. Poseban Swift HTTP test prolazi korisnički tok i zatim kao administrator čita isti upis. Validator klijenata izvršio je još 11 scenarija, od čega devet u Chrome-u, jedan sa iscrtavanjem SwiftUI kalendara i jedan sa prekidom odgovora posle stvarnog upisa prijave. Svih pet Swift Testing testova jezgra je prošlo. Komande za ponavljanje nalaze se u [uputstvu](../../README.md).
 
 U dodatnoj izvršnoj probi na ovom Mac-u UIKit je izvornih 2.400 × 1.200 piksela kroz produkcijsku putanju za pripremu dokaza pretvorio u čitljiv JPEG od 1.600 × 800 piksela i 21.279 bajtova. Isti ulaz i granice nalaze se u Xcode testu `testReturnPhotoIsReadableAndFitsTheUploadLimit`. Stvaran snimak, dozvole i izvršenje XCTest paketa na iOS-u traže Xcode sa odgovarajućim SDK-om i uređaj za kameru.
+
+## Naknadna provera na GitHub-u
+
+[GitHub CI izveštaj](github-ci.md) beleži uspešan unsigned iOS simulator build na Xcode-u 16.4 i ponovljene servisne i Swift testove 7.12.2026. Time je dopunjena ranija granica dokaza bez Xcode-a; provera stvarne kamere i uređaja ostaje otvorena.
