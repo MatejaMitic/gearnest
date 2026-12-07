@@ -1,4 +1,4 @@
-# Oprema ETF — iOS
+# GearNest — iOS
 
 Nativna iOS aplikacija na SwiftUI/URLSession sa prenosivim `RentalCore` Swift jezgrom. Mobilni klijent pokriva F01–F13 iz `implementacija-ios/dokumentacija/ios-sqlite/ugovor.md`.
 

@@ -1,6 +1,8 @@
-# Faculty Equipment Rental · iOS
+# GearNest
 
-[![macOS checks and iOS build](https://github.com/MatejaMitic/faculty-equipment-rental-ios/actions/workflows/ci.yml/badge.svg)](https://github.com/MatejaMitic/faculty-equipment-rental-ios/actions/workflows/ci.yml)
+**One home for campus gear.**
+
+[![macOS checks and iOS build](https://github.com/MatejaMitic/gearnest/actions/workflows/ci.yml/badge.svg)](https://github.com/MatejaMitic/gearnest/actions/workflows/ci.yml)
 
 A university equipment rental system with a **native SwiftUI iPhone app**, a **web administration interface**, and a shared **Node.js 24 + SQLite service**. Built for the User Interface Programming course (PKI), School of Electrical Engineering, University of Belgrade, 2026/2027.
 
@@ -32,8 +34,8 @@ The [requirements matrix](implementacija-ios/dokumentacija/ios-sqlite/matrica.md
 ## Quick start
 
 ```sh
-git clone https://github.com/MatejaMitic/faculty-equipment-rental-ios.git
-cd faculty-equipment-rental-ios
+git clone https://github.com/MatejaMitic/gearnest.git
+cd gearnest
 node implementacija-ios/servis/server.mjs
 ```
 
@@ -94,7 +96,7 @@ bash implementacija-ios/provere/tipovi-ui.sh
 
 The implementation validation recorded **20 service/integration tests**, **11 additional client scenarios**, and **5 Swift core tests** passing. The client scenarios include browser interactions, Swift URLSession traffic and a rendered SwiftUI calendar. See the separate [service report](implementacija-ios/dokumentacija/ios-sqlite/validacija-servisa.md) and [client report](implementacija-ios/dokumentacija/ios-sqlite/validacija-klijenata.md).
 
-The original reports were written without full Xcode. A subsequent [GitHub CI run](https://github.com/MatejaMitic/faculty-equipment-rental-ios/actions/runs/47715008526) passed all 20 service/integration tests, all 5 Swift core tests and an **unsigned iOS simulator build with Xcode 16.4**. See the [CI verification note](implementacija-ios/dokumentacija/ios-sqlite/github-ci.md) and the [latest workflow result](https://github.com/MatejaMitic/faculty-equipment-rental-ios/actions/workflows/ci.yml). Real camera capture, system permissions and device Keychain/LAN behavior still require a physical-device check.
+The original reports were written without full Xcode. A subsequent [GitHub CI run](https://github.com/MatejaMitic/gearnest/actions/runs/47715008526) passed all 20 service/integration tests, all 5 Swift core tests and an **unsigned iOS simulator build with Xcode 16.4**. See the [CI verification note](implementacija-ios/dokumentacija/ios-sqlite/github-ci.md) and the [latest workflow result](https://github.com/MatejaMitic/gearnest/actions/workflows/ci.yml). Real camera capture, system permissions and device Keychain/LAN behavior still require a physical-device check.
 
 ## Repository layout
 

@@ -21,7 +21,7 @@ See [the full image credits](implementacija-ios/resursi/LICENCE.md) for source l
 
 ## Course material
 
-The original assignment in `izvorni_materijal/` is teaching material from the School of Electrical Engineering, University of Belgrade. It is included as the specification for this private coursework repository; no license or ownership over that material is asserted by this project.
+The original assignment in `izvorni_materijal/` is teaching material from the School of Electrical Engineering, University of Belgrade. It is included as the specification for this coursework repository; no license or ownership over that material is asserted by this project.
 
 ## Runtime and optional tools
 

@@ -1,4 +1,4 @@
-# Fakultetski inventar za iOS i veb
+# GearNest — fakultetski inventar za iOS i veb
 
 Student koristi aplikaciju RentalApp na iPhone-u, a administrator otvara veb aplikaciju na Mac-u. Oba klijenta šalju zahteve istom servisu. SQLite datoteka na računaru čuva naloge, termine, iznajmljivanja, dokaze i odluke.
 
@@ -80,4 +80,4 @@ Podešavanja za pristup lokalnoj mreži i lokalni HTTP zasnivaju se na Apple dok
 
 ## GitHub i naknadna provera
 
-[Privatni GitHub repozitorijum](https://github.com/MatejaMitic/faculty-equipment-rental-ios) sadrži izvorni kod i uputstva. Naknadna [GitHub CI provera](dokumentacija/ios-sqlite/github-ci.md) od 7.12.2026. potvrdila je iOS simulator build na Xcode-u 16.4, uz 20 servisnih/integracionih i pet Swift testova. Fizička kamera i dozvole na iPhone-u ostaju zasebna provera.
+[GitHub repozitorijum](https://github.com/MatejaMitic/gearnest) sadrži izvorni kod i uputstva. Naknadna [GitHub CI provera](dokumentacija/ios-sqlite/github-ci.md) od 7.12.2026. potvrdila je iOS simulator build na Xcode-u 16.4, uz 20 servisnih/integracionih i pet Swift testova. Fizička kamera i dozvole na iPhone-u ostaju zasebna provera.
